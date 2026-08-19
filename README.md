@@ -83,6 +83,14 @@ Bu paket hər ikisini həll edir. Proqramı dəyişdirmək lazım deyil.
 
 Hazırdır. İstənilən proqramda yazmağa başlayın.
 
+## App menu translation
+
+`translation/strings-az-additions.xml` holds 357 Azerbaijani translations for HeliBoard settings screens that are still shown in English. Adding them takes the Azerbaijani app translation from 33 percent to 98 percent.
+
+This file cannot be sent as a pull request. HeliBoard manages translations through [Weblate](https://translate.codeberg.org/projects/heliboard/) and rejects translation pull requests because they conflict with it. Upload the file there instead, under Azerbaijani, using the file upload option.
+
+Two notes for whoever uploads it. The gesture data screens contain privacy and consent text, so a native speaker should read those entries before they go live. And `hidden_features_message` is left in English on purpose, because the project maintainer notes it is a copy of the wiki and of little value to translate.
+
 ## Sources and licenses
 
 The layout files in this repository are original work and are released under GPL-3.0, matching HeliBoard.
@@ -93,11 +101,3 @@ The dictionary files are redistributed unchanged from the [aosp-dictionaries](ht
 * `emoji_az.dict`, 9,948 entries, built from Unicode CLDR under the Unicode License v3 and from Signal data under AGPL-3.0.
 
 HeliBoard itself is by the HeliBorg team, licensed GPL-3.0, and is not affiliated with this repository.
-
-## App menu translation
-
-`translation/strings-az-additions.xml` holds 357 Azerbaijani translations for HeliBoard settings screens that are still shown in English. Adding them takes the Azerbaijani app translation from 33 percent to 98 percent.
-
-This file cannot be sent as a pull request. HeliBoard manages translations through [Weblate](https://translate.codeberg.org/projects/heliboard/) and rejects translation pull requests because they conflict with it. Upload the file there instead, under Azerbaijani, using the file upload option.
-
-Two notes for whoever uploads it. The gesture data screens contain privacy and consent text, so a native speaker should read those entries before they go live. And `hidden_features_message` is left in English on purpose, because the project maintainer notes it is a copy of the wiki and of little value to translate.
