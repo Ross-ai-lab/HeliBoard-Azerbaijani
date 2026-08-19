@@ -1,0 +1,431 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Azerbaijani additions for HeliBoard, generated for upload to Weblate. -->
+<resources>
+    <string name="emoji_dictionary_required">Bu funksiyanın işləməsi üçün emoji lüğəti lazımdır. .dict formatında lüğətləri %s yükləyə bilərsiniz.</string>
+    <string name="prefs_always_show_suggestions_summary">Digər tətbiqlərin təklifləri söndürmək istəyini nəzərə alma (problem yarada bilər)</string>
+    <string name="prefs_always_show_suggestions_except_web_text">Veb mətn sahələrində təklifləri həmişə göstərmə</string>
+    <string name="prefs_always_show_suggestions_except_web_text_summary">Veb mətn sahələri (əsasən brauzerlərdə olur) təklifləri həmişə göstər ayarı ilə bağlı problemlərin ən çox rast gəlinən səbəbidir</string>
+    <string name="more_autocorrect_summary">Mətn sahəsi açıq şəkildə istəməsə də avtomatik düzəlişi tətbiq et</string>
+    <string name="auto_correction_confidence">Avtomatik düzəlişin həssaslığı</string>
+    <string name="auto_correct_shortcuts">Qısaltmaları avtomatik düzəlt</string>
+    <string name="auto_correct_shortcuts_summary">Aktiv olduqda qısaltmalar avtomatik düzəlişlə açıla bilər</string>
+    <string name="auto_correct_capitalized_suggestions">Böyük hərfli təklifləri avtomatik düzəlt</string>
+    <string name="auto_correct_capitalized_suggestions_description">Təklifləri böyük hərflə yazmaq üçün shift basıldıqdan sonra avtomatik düzəliş işə düşəcək</string>
+    <string name="backspace_reverts_autocorrect">Backspace avtomatik düzəlişi geri qaytarır</string>
+    <string name="center_suggestion_text_to_enter">Həmişə ortadakı təklifi işlət</string>
+    <string name="center_suggestion_text_to_enter_summary">Boşluq və ya durğu işarəsi basıldıqda ortadakı təklif daxil ediləcək</string>
+    <string name="custom_punctuation_suggestions">Durğu işarəsi təkliflərini təyin et</string>
+    <string name="gesture_floating_preview_dynamic_summary">Jest zamanı önizləməni hərəkət etdir</string>
+    <string name="clipboard_history_files">Şəkil və digər faylları mübadilə tarixçəsinə əlavə et</string>
+    <string name="clipboard_history_max_file_size">Mübadilə buferinin ölçü həddi</string>
+    <string name="item_description">Təsvir: %s</string>
+    <string name="item_type">Növ: %s</string>
+    <string name="abbreviation_unit_mb">%s MB</string>
+    <string name="timestamp_format_title">Vaxt möhürü düyməsinin formatı</string>
+    <string name="timestamp_description">Vaxt möhürü düyməsini \'timestamp\' düyməsi olan fərdi düzümlə və ya -10043 düymə kodu ilə əlavə edə bilərsiniz</string>
+    <string name="load_gesture_library_summary">Jestlə yazmanı işə salmaq üçün kitabxana faylı təqdim edin</string>
+    <string name="load_gesture_library_message">\'%s\' üçün kitabxana lazımdır. Uyğun olmayan kitabxanalar jestlə yazma zamanı çökə bilər.
+        \n\nXəbərdarlıq: kənar kodun yüklənməsi təhlükəsizlik riski daşıya bilər. Yalnız etibar etdiyiniz mənbədən olan kitabxananı işlədin.</string>
+    <string name="checksum_mismatch_message">Naməlum kitabxana faylı. Onu etibarlı mənbədən aldığınıza və \'%s\' üçün olduğuna əminsinizmi?</string>
+    <string name="shift_removes_autospace">Shift basıldıqda avtomatik boşluq olmasın</string>
+    <string name="shift_removes_autospace_summary">Shift gözləyən avtomatik boşluğu ləğv edir</string>
+    <string name="show_popup_keys_title">Diakritik işarəli əlavə hərfləri açılan pəncərədə göstər</string>
+    <string name="show_popup_keys_normal">Klaviatura dillərində təyin olunmuş variantları göstər</string>
+    <string name="show_popup_keys_main">Çox işlənən variantları əlavə et (standart)</string>
+    <string name="show_popup_keys_more">Adi variantları əlavə et</string>
+    <string name="show_popup_keys_all">Bütün mövcud variantları əlavə et</string>
+    <string name="url_detection_title">URL aşkarlanması</string>
+    <string name="url_detection_summary">URL və oxşar mətnləri tək söz kimi tanımağa çalış</string>
+    <string name="incognito">Məxfi rejimi məcbur et</string>
+    <string name="prefs_force_incognito_mode_summary">Yeni sözlərin öyrənilməsini söndür</string>
+    <string name="more_keys_strip_description">Əlavə düymələr</string>
+    <string name="language_and_layouts_title">Dillər və düzümlər</string>
+    <string name="popup_keys_symbols">Simvollar</string>
+    <string name="toolbar_mode">Alət paneli rejimi</string>
+    <string name="toolbar_mode_expandable">Alət paneli düymələri və təkliflər</string>
+    <string name="toolbar_mode_toolbar_keys">Yalnız alət paneli düymələri</string>
+    <string name="toolbar_mode_suggestion_strip">Yalnız təkliflər</string>
+    <string name="toolbar_mode_hidden">Gizli</string>
+    <string name="toolbar_hiding_global">Mübadilə və emoji alət panellərini də gizlət</string>
+    <string name="toolbar_keys">Alət paneli düymələrini seç</string>
+    <string name="clipboard">Mübadilə buferi</string>
+    <string name="clear_clipboard">Mübadilə buferini təmizlə</string>
+    <string name="voice">Səslə daxiletmə</string>
+    <string name="select_word">Sözü seç</string>
+    <string name="one_handed">Təkəlli rejim</string>
+    <string name="split">Bölünmüş klaviatura</string>
+    <string name="full_left">Tam sola</string>
+    <string name="full_right">Tam sağa</string>
+    <string name="page_start">Səhifənin başı</string>
+    <string name="page_end">Səhifənin sonu</string>
+    <string name="left">Sola</string>
+    <string name="right">Sağa</string>
+    <string name="up">Yuxarı</string>
+    <string name="down">Aşağı</string>
+    <string name="word_left">Bir söz sola</string>
+    <string name="word_right">Bir söz sağa</string>
+    <string name="page_up">Səhifə yuxarı</string>
+    <string name="page_down">Səhifə aşağı</string>
+    <string name="close_history">Mübadilə tarixçəsini bağla</string>
+    <string name="emoji">Emoji</string>
+    <string name="floating">Üzən klaviatura</string>
+    <string name="clipboard_toolbar_keys">Mübadilə alət paneli düymələrini seç</string>
+    <string name="pinned_toolbar_keys">Sabitlənmiş alət paneli düymələrini seç</string>
+    <string name="quick_pin_toolbar_keys">Uzun basmaqla alət paneli düyməsini sabitlə</string>
+    <string name="quick_pin_toolbar_keys_summary">Bu, sabitlənməmiş alət paneli düymələri üçün digər uzun basma əməliyyatlarını söndürəcək</string>
+    <string name="show_popup_hints">Funksional ipucularını göstər</string>
+    <string name="show_popup_hints_summary">Funksional düyməyə uzun basmaq açılan pəncərə açırsa ipucu göstər</string>
+    <string name="remove_redundant_popups">Təkrarlanan açılan düymələri sil</string>
+    <string name="remove_redundant_popups_summary">Əsas düzümdə artıq olan açılan düymələri gizlət</string>
+    <string name="prefs_long_press_keyboard_to_change_lang">Boşluq düyməsi ilə daxiletmə üsulunu dəyiş</string>
+    <string name="prefs_long_press_keyboard_to_change_lang_summary">Boşluq düyməsinə uzun basmaq daxiletmə üsulu seçimi menyusunu açacaq</string>
+    <string name="prefs_long_press_symbol_for_numpad">Rəqəm paneli üçün simvol düyməsinə uzun bas</string>
+    <string name="prefs_narrow_key_gaps">Dar düymə aralıqları</string>
+    <string name="prefs_key_gap_scale">Düymə aralığının ölçüsü</string>
+    <string name="prefs_keyboard_height_scale">Klaviaturanın hündürlüyü</string>
+    <string name="prefs_bottom_padding_scale">Aşağı boşluğun ölçüsü</string>
+    <string name="prefs_bottom_row_scale">Aşağı sıranın ölçüsü</string>
+    <string name="prefs_side_padding_scale">Yan boşluğun ölçüsü</string>
+    <string name="prefs_font_scale">Klaviatura şrifti ölçüsü</string>
+    <string name="prefs_hint_font_scale">Düymə ipucusu şrifti ölçüsü</string>
+    <string name="prefs_emoji_font_scale">Emoji görünüşü şrifti ölçüsü</string>
+    <string name="prefs_emoji_key_fit">Emoji düyməsinin ölçüsünü şrift ölçüsünə uyğunlaşdır</string>
+    <string name="prefs_emoji_skin_tone">Standart emoji dəri tonu</string>
+    <string name="prefs_emoji_skin_tone_neutral">Neytral</string>
+    <string name="prefs_space_bar_text">Boşluq düyməsində fərdi mətn</string>
+    <string name="custom_font">Fayldan fərdi şrift təyin et</string>
+    <string name="custom_emoji_font">Fayldan fərdi emoji şrifti təyin et</string>
+    <string name="subtype_mns">Mansi</string>
+    <string name="subtype_xdq">Kaytak</string>
+    <string name="subtype_dag">Daqbani</string>
+    <string name="subtype_st">Sesoto</string>
+    <string name="subtype_dru">Darqin (Uraxi)</string>
+    <string name="subtype_mhr">Mari (Şərq)</string>
+    <string name="subtype_tok">Toki Pona</string>
+    <string name="subtype_with_layout_generic">%1$s (%2$s)</string>
+    <string name="subtype_generic_extended">%s (genişləndirilmiş)</string>
+    <string name="subtype_generic_4row">%s (4 sıra)</string>
+    <string name="subtype_akkhor_bn_BD">%s (Akkhor)</string>
+    <string name="subtype_probhat_bn_BD">%s (Probhat)</string>
+    <string name="subtype_baishakhi_bn_IN">%s (Baishakhi)</string>
+    <string name="subtype_khipro_bn">%s (Khipro)</string>
+    <string name="subtype_generic_phonetic">%s (fonetik)</string>
+    <string name="subtype_generic_sebeolsik_390">%s (Sebeolsik 390)</string>
+    <string name="subtype_generic_sebeolsik_final">%s (Sebeolsik Final)</string>
+    <string name="subtype_generic_student">%s (tələbə)</string>
+    <string name="load">Yüklə</string>
+    <string name="button_title_add_custom_layout">Fərdi düzüm əlavə et</string>
+    <string name="message_add_custom_layout">Uyğun formatda fayl seçin. Formatlar haqqında məlumat %s mövcuddur.</string>
+    <string name="button_load_custom">Faylı yüklə</string>
+    <string name="button_save_file">Fayla yaz</string>
+    <string name="copy_to_clipboard">Mübadilə buferinə kopyala</string>
+    <string name="file_read_error">Fayl oxunmur</string>
+    <string name="delete_layout">%s fərdi düzümü həqiqətən silinsin?</string>
+    <string name="layout_in_use">Xəbərdarlıq: düzüm hazırda istifadə olunur</string>
+    <string name="layout_error">Düzüm xətası: %s</string>
+    <string name="edit_layout">Düzümün mətnini redaktə etmək üçün toxunun</string>
+    <string name="settings_screen_secondary_layouts">İkinci dərəcəli düzümlər</string>
+    <string name="layout_functional_keys">Funksional düymələr</string>
+    <string name="layout_functional_keys_tablet">Funksional düymələr (böyük ekran)</string>
+    <string name="layout_functional_keys_khipro">Funksional düymələr (Khipro)</string>
+    <string name="layout_functional_keys_symbols">Funksional düymələr (simvollar)</string>
+    <string name="layout_functional_keys_symbols_shifted">Funksional düymələr (əlavə simvollar)</string>
+    <string name="layout_symbols">Simvollar</string>
+    <string name="layout_symbols_arabic">Simvollar (ərəb)</string>
+    <string name="layout_symbols_shifted">Əlavə simvollar</string>
+    <string name="layout_phone">Telefon</string>
+    <string name="layout_phone_symbols">Telefon simvolları</string>
+    <string name="layout_number">Rəqəmlər</string>
+    <string name="layout_numpad">Rəqəm paneli</string>
+    <string name="layout_numpad_landscape">Rəqəm paneli (üfüqi)</string>
+    <string name="layout_dpad">İdarə düymələri</string>
+    <string name="layout_number_row">Rəqəm sırası</string>
+    <string name="layout_number_row_basic">Rəqəm sırası (sadə)</string>
+    <string name="layout_emoji_bottom_row">Emoji alt sırası</string>
+    <string name="layout_emoji_bottom_row_with_action">Əməliyyat düyməsi ilə emoji alt sırası</string>
+    <string name="layout_clip_bottom_row">Mübadilə alt sırası</string>
+    <string name="layout_clip_bottom_row_with_action">Əməliyyat düyməsi ilə mübadilə alt sırası</string>
+    <string name="customize_background_image">Fon şəkli təyin et</string>
+    <string name="customize_background_image_landscape">Fon şəkli təyin et (üfüqi)</string>
+    <string name="summary_customize_background_image_landscape">Təyin edilməsə, şaquli şəkil istifadə olunacaq</string>
+    <string name="customize_currencies_detail">Əsas və ən çoxu 6 əlavə valyuta simvolunu boşluqla ayıraraq təyin edin</string>
+    <string name="switch_keyboard_after">Əsas klaviaturaya keç…</string>
+    <string name="after_emoji">Emoji görünüşündə emoji seçdikdə</string>
+    <string name="after_clip">Mübadilə tarixçəsindən qeyd seçdikdə</string>
+    <string name="after_symbol_and_space">Simvol görünüşündə digər düymələrdən sonra enter və ya boşluq basdıqda</string>
+    <string name="after_numpad_and_space">Rəqəm panelində digər düymələrdən sonra enter və ya boşluq basdıqda</string>
+    <string name="day_or_night_image">Şəkil gündüz, yoxsa gecə rejimi üçün təyin edilsin?</string>
+    <string name="day_or_night_day">Gündüz</string>
+    <string name="day_or_night_night">Gecə</string>
+    <string name="prefs_key_emoji_max_sdk">Emoji versiyasını dəyiş</string>
+    <string name="setup_step3_action">Klaviaturanı tənzimlə</string>
+    <string name="dictionary_settings_category">Lüğətlər</string>
+    <string name="internal_dictionary_summary">Daxili əsas lüğət</string>
+    <string name="add_new_dictionary_title">"Fayldan lüğət əlavə et"</string>
+    <string name="button_select_language">"Dil seç"</string>
+    <string name="replace_dictionary_message">"\"%1$s\" istifadəçi lüğəti həqiqətən əvəz olunsun?\n Hazırkı lüğət: %2$s\n Yeni lüğət: %3$s"</string>
+    <string name="replace_dictionary">"Lüğəti əvəz et"</string>
+    <string name="remove_dictionary_message">"\"%s\" istifadəçi lüğəti həqiqətən silinsin?"</string>
+    <string name="no_dictionary_message">"Lüğət olmadan yalnız əvvəllər yazdığınız mətn üçün təkliflər alacaqsınız.&lt;br&gt;
+        Lüğətləri %1$s yükləyə, və ya \"%2$s\" üçün lüğətin birbaşa yüklənə biləcəyini %3$s yoxlaya bilərsiniz."</string>
+    <string name="no_dictionary_dont_show_again_button">"Bir daha göstərmə"</string>
+    <string name="add_dictionary">"Əlavə etmək üçün lüğət seçin. .dict formatında lüğətləri %s yükləyə bilərsiniz."</string>
+    <string name="dictionary_link_text">"buradan"</string>
+    <string name="available_dictionary_experimental">"%s (sınaq)"</string>
+    <string name="dictionary_file_error">"Xəta: seçilmiş fayl düzgün lüğət faylı deyil"</string>
+    <string name="dictionary_file_wrong_script">"Xəta: yazı sistemi bu klaviatura ilə uyğun gəlmir"</string>
+    <string name="dictionary_load_error">"Lüğət faylı yüklənərkən xəta"</string>
+    <string name="user_dict_settings_add_weight_value">Çəki:</string>
+    <string name="user_dict_word_already_present">Bu söz %s istifadəçi lüğətində artıq var. Başqa söz yazın.</string>
+    <string name="user_dict_add_word_button">Söz əlavə et</string>
+    <string name="theme_style">Üslub</string>
+    <string name="icon_style">İkon üslubu</string>
+    <string name="style_name_Rounded">Yumru</string>
+    <string name="theme_colors_night">Rənglər (gecə)</string>
+    <string name="key_borders">Düymə sərhədləri</string>
+    <string name="day_night_mode">Avtomatik gündüz/gecə rejimi</string>
+    <string name="day_night_mode_summary">Görünüş sistem ayarlarına uyğun olacaq</string>
+    <string name="theme_navbar">Naviqasiya panelini rəngləndir</string>
+    <string name="theme_name_light">Açıq</string>
+    <string name="theme_name_holo_white">Holo White</string>
+    <string name="theme_name_dark">Tünd</string>
+    <string name="theme_name_darker">Daha tünd</string>
+    <string name="theme_name_black">Qara</string>
+    <string name="theme_name_dynamic">Dinamik rənglər</string>
+    <string name="theme_name_blue_gray">Mavi boz</string>
+    <string name="theme_name_brown">Qəhvəyi</string>
+    <string name="theme_name_chocolate">Şokolad</string>
+    <string name="theme_name_cloudy">Buludlu</string>
+    <string name="theme_name_forest">Meşə</string>
+    <string name="theme_name_indigo">İndiqo</string>
+    <string name="theme_name_ocean">Okean</string>
+    <string name="theme_name_pink">Çəhrayı</string>
+    <string name="theme_name_sand">Qum</string>
+    <string name="theme_name_violette">Bənövşəyi</string>
+    <string name="theme_name_user">İstifadəçi təyinli</string>
+    <string name="auto_user_color">Rəngi avtomatik seç</string>
+    <string name="main_colors">Yalnız əsas rəngləri göstər</string>
+    <string name="more_colors">Daha çox rəng göstər</string>
+    <string name="all_colors">Bütün rəngləri göstər</string>
+    <string name="all_colors_warning">Bu ayar daxildə istifadə olunan bütün rəngləri göstərir. Rənglərin siyahısı istənilən vaxt dəyişə bilər. Standart dəyərlər adi rənglərdən çıxarılır və adları tərcümə edilməyəcək.</string>
+    <string name="select_color_background">Klaviatura fonu</string>
+    <string name="select_color_key">Düymə mətni</string>
+    <string name="select_color_key_hint">Düymə ipucusu mətni</string>
+    <string name="select_color_suggestion">Təklif zolağının mətni</string>
+    <string name="select_color_key_background">Düymə fonu</string>
+    <string name="select_color_functional_key_background">Funksional düymə fonu</string>
+    <string name="select_color_spacebar_background">Boşluq düyməsinin fonu</string>
+    <string name="select_color_spacebar_text">Boşluq düyməsinin mətni</string>
+    <string name="select_color_accent">Vurğu</string>
+    <string name="select_color_gesture">Jestlə daxiletmə</string>
+    <string name="get_colors_message">"Rəngləri %s tapa və paylaşa bilərsiniz."</string>
+    <string name="get_layouts_message">"Düzümləri %s tapa və paylaşa bilərsiniz."</string>
+    <string name="discussion_section_link">"müzakirə bölməsində"</string>
+    <string name="settings_screen_about">Haqqında</string>
+    <string name="version">Versiya</string>
+    <string name="about_github_link">GitHub-da bax</string>
+    <string name="about_wiki_link">Vikiyə keç</string>
+    <string name="about_wiki_link_description">Vikini istənilən GitHub istifadəçisi yaxşılaşdıra bilər!</string>
+    <string name="about_community_links">İcma keçidləri</string>
+    <string name="about_community_links_description">Mövzular, düzüm redaktoru, müzakirələr, …</string>
+    <string name="save_log">Jurnalı yadda saxla</string>
+    <string name="license">Açıq mənbə lisenziyası</string>
+    <string name="gnu_gpl">GNU General Public License v3.0</string>
+    <string name="dialog_close">Bağla</string>
+    <string name="text_tap_languages">Ayarları açmaq üçün dilə toxunun</string>
+    <string name="settings_screen_toolbar">Alət paneli</string>
+    <string name="hidden_features_title">Gizli funksiyaların təsviri</string>
+    <string name="hidden_features_summary">Gözdən qaça bilən funksiyaları göstər</string>
+    <string name="hidden_features_text">cihaz qorumalı yaddaş</string>
+    <string name="label_enter_key">Enter</string>
+    <string name="label_tab_key">Tab</string>
+    <string name="label_delete_key">Sil</string>
+    <string name="label_shift_key">Shift</string>
+    <string name="label_shift_key_shifted">Shift (basılı)</string>
+    <string name="label_shift_key_locked">Caps lock</string>
+    <string name="label_space_key_for_number_layout">Boşluq (rəqəm düzümü)</string>
+    <string name="label_stop_onehanded_mode_key">Təkəlli rejimi bitir</string>
+    <string name="label_resize_onehanded_key">Təkəlli rejimin ölçüsünü dəyiş</string>
+    <string name="label_switch_onehanded_key">Təkəlli rejimin tərəfini dəyiş</string>
+    <string name="label_shortcut_key_disabled">Səslə daxiletmə söndürülüb</string>
+    <string name="label_toolbar_key">Alət panelini göstər / gizlət</string>
+    <string name="label_zwj_key">Sıfır enli birləşdirici</string>
+    <string name="label_zwnj_key">Sıfır enli ayırıcı</string>
+    <string name="label_bin">Səbət</string>
+    <string name="show_horizontal_space_swipe">Boşluq düyməsində üfüqi sürüşdürmə jesti</string>
+    <string name="show_vertical_space_swipe">Boşluq düyməsində şaquli sürüşdürmə jesti</string>
+    <string name="action_none">Yoxdur</string>
+    <string name="space_swipe_move_cursor_entry">Kursoru hərəkət etdir</string>
+    <string name="space_swipe_toggle_numpad_entry">Rəqəm panelini aç/bağla</string>
+    <string name="space_swipe_toggle_dpad_entry">İdarə düymələrini aç/bağla</string>
+    <string name="space_swipe_hide_keyboard_entry">Klaviaturanı gizlət</string>
+    <string name="space_swipe_touchpad_mode_entry">Toxunma paneli rejimi</string>
+    <string name="touchpad_sensitivity">Toxunma panelinin həssaslığı</string>
+    <string name="touchpad_edge_scroll">Toxunma panelinin kənar sürüşdürməsi</string>
+    <string name="touchpad_edge_scroll_description">Klaviaturanın kənarına sürüşdürdükdə avtomatik sürüşdür</string>
+    <string name="var_toolbar_direction">Dəyişkən alət paneli istiqaməti</string>
+    <string name="var_toolbar_direction_summary">Sağdan sola yazılan klaviatura alt növü seçildikdə istiqaməti tərsinə çevir</string>
+    <string name="toolbar_only_with_hw_keyboard">Fiziki klaviatura ilə yalnız alət panelini göstər</string>
+    <string name="toolbar_only_with_hw_keyboard_summary">Sistem ayarlarında virtual klaviaturanın göstərilməsini yenə də aktiv etməlisiniz</string>
+    <string name="prefs_language_swipe_distance">Dil dəyişmə sürüşdürmə məsafəsi</string>
+    <string name="customize_toolbar_key_codes">Alət paneli düymə kodlarını fərdiləşdir</string>
+    <string name="customize_toolbar_key_code_reset_message">Bütün fərdi düymə kodları həqiqətən təmizlənsin?</string>
+    <string name="key_code">Düymə kodu</string>
+    <string name="long_press_code">Uzun basma kodu</string>
+    <string name="auto_show_toolbar">Alət panelini avtomatik göstər</string>
+    <string name="auto_show_toolbar_summary">Daxiletmə başlayanda və ya mətn seçiləndə alət panelini göstər</string>
+    <string name="auto_hide_toolbar">Alət panelini avtomatik gizlət</string>
+    <string name="auto_hide_toolbar_summary">Təkliflər mövcud olduqda alət panelini gizlət</string>
+    <string name="toast_msg_clipboard_copy">Məzmun kopyalandı</string>
+    <string name="customize_icons">İkonları fərdiləşdir</string>
+    <string name="customize_icons_reset_message">Bütün fərdi ikonlar həqiqətən sıfırlansın?</string>
+    <string name="delete_confirmation">%s həqiqətən silinsin?</string>
+    <string name="name_invalid">Yanlış ad</string>
+    <string name="custom_subtype">Fərdi alt növ</string>
+    <string name="landscape">Üfüqi</string>
+    <string name="folded">Qatlanmış</string>
+    <string name="emoji_search_title">Emoji axtar</string>
+    <string name="search_field_placeholder">Axtar</string>
+    <string name="ask_later">Sonra soruş</string>
+    <string name="spell_check_suggestions">Orfoqrafiya təkliflərini göstər</string>
+    <string name="spell_check_suggestions_summary">Qırmızı altdan xətli sözü seçdikdə təklifləri göstər. Tətbiqin standart orfoqrafiya yoxlayıcısı kimi təyin olunmasını tələb edir.</string>
+    <string name="gesture_data_screen">Jest məlumatının toplanması</string>
+    <string name="gesture_data_description">&lt;b&gt;Jest məlumatının toplanması ekranına xoş gəlmisiniz!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;
+        Bu, bağlı mənbəli Google kitabxanasını əvəz edə bilən tam açıq mənbəli jestlə yazma kitabxanası yaratmağa çalışan &lt;a href=https://nlnet.nl/project/GestureTyping&gt;NLnet tərəfindən maliyyələşdirilən layihənin&lt;/a&gt; bir hissəsidir.&lt;br/&gt;
+        Nəticənin AOSP əsaslı klaviaturalar üçün sadə əvəzedici olması, həm də başqa klaviaturalarla, məsələn FlorisBoard ilə işləməsi planlaşdırılır.&lt;br/&gt;&lt;br/&gt;
+        Kitabxananın hazırlanması üçün müxtəlif dillərdə və müxtəlif istifadəçilərdən toplanmış ətraflı jest məlumatının olması çox faydalıdır.&lt;br/&gt;
+        Jestlə yazma məlumatını toplayıb göndərməklə siz kitabxananın hazırlanmasında istifadə olunacaq açıq jest məlumat toplusuna töhfə verə bilərsiniz. Məlumat toplusu, toplama mərhələsi %s tarixində bitdikdən bir müddət sonra CC BY-SA 4.0 lisenziyası ilə dərc olunacaq.
+        Məlumat topladıqdan sonra onu bu ekranın aşağısındakı paylaşma ikonu ilə göndərə bilərsiniz.</string>
+    <string name="gesture_data_info">Bu nədir?</string>
+    <string name="gesture_data_description_modes">Töhfə verməyin \"təhlükəsiz\" yolu &lt;i&gt;aktiv toplama&lt;/i&gt; rejimidir: sizə konkret bir söz göstərilir və siz onu jestlə yazırsınız.&lt;br/&gt;
+        &lt;i&gt;Fon toplaması&lt;/i&gt; rejimindən də istifadə edə bilərsiniz: burada başqa tətbiqlərdə adi jestlə yazmanızdan nümunələr verirsiniz.
+        Bu yanaşmanın həssaslığına görə o, yalnız sizin razılığınızla işə düşür, tənzimlənə bilir və göndərəcəyiniz məlumat üçün baxış ekranı var.</string>
+    <string name="gesture_data_description_privacy">Məxfilik\n\n
+        Göndərdiyiniz məlumat bunlardan ibarətdir: hədəf söz, klaviatura düzümü və ölçüləri, jest (vaxtlar və koordinatlar), hazırkı kitabxananın təklifləri, istifadə olunan lüğətlərin heş dəyəri, tətbiq versiyası, məlumat toplama rejimi, jestlə yazma kitabxanasının Google-un "standart" kitabxanası olub-olmaması, və hər jestlə gedən identifikator.\n
+        Göndərilən məlumat saxlanıldığı ProtonMail poçt qutusundan ilk fürsətdə yüklənib silinəcək.
+        Jest məlumatının toplanma mərhələsi bitdikdən sonra bütün istifadəçilərdən toplanmış məlumat toplusu Creative Commons BY-SA 4.0 lisenziyası ilə dərc olunacaq.\n\n
+
+        Məxfiliyinizi qorumaq cəhdinin bir hissəsi olaraq siz müəllif kimi açıq şəkildə göstərilməyəcəksiniz. Töhfəniz \"The HeliBoard Gesture Data Project Contributors\" adı ilə qeyd olunacaq. Bu ekranda yaratdığınız məlumatı sizin şəxsiyyətinizlə əlaqələndirmək mümkün olmamalıdır. Bununla belə, hansı jestlərin eyni şəxs tərəfindən edildiyini müəyyən etmək mümkün ola bilər.
+        Bu, məsələn fərdi klaviatura düzümündən, klaviatura ölçülərindən, dildən, və ya fərdi jest üslubundan çıxarıla bilər.\n\n</string>
+    <string name="gesture_data_privacy">Məxfilik</string>
+    <string name="gesture_data_get_data">Jest məlumatı faylını paylaş</string>
+    <string name="gesture_data_delete_data">Jest məlumatını təmizlə</string>
+    <string name="gesture_data_send_mail">Məlumatı e-poçtla göndər</string>
+    <string name="gesture_data_copy_mail">E-poçt ünvanını kopyala</string>
+    <string name="gesture_data_mail_use">Nəzərə alın ki, bu e-poçt ünvanı məlumat göndərişləri üçündür, sürətli və ya müntəzəm cavab almaya bilərsiniz.</string>
+    <string name="gesture_data_share_duplicate">Düzgün alındığına əmin deyilsinizsə, artıq göndərilmiş məlumatı yenidən paylaşa bilərsiniz.
+        Məlumatı emal edərkən təkrarları aşkarlayıb silirik.</string>
+    <string name="gesture_data_please_type">Zəhmət olmasa jestlə yazın:</string>
+    <string name="gesture_data_please_switch_keyboard">Zəhmət olmasa %s klaviaturasına keçin</string>
+    <string name="gesture_data_next_save">"%s" alındı. Düzgün jest etdiyinizə əminsinizsə toxunun</string>
+    <string name="gesture_data_next">Sözü ötür</string>
+    <string name="gesture_data_active_count">Bu sessiyada %1$s söz, ümumilikdə %2$s söz (%3$s artıq göndərilib və ya silinib)</string>
+    <string name="gesture_data_review_screen_title">Jest məlumatına bax və paylaş</string>
+    <string name="gesture_data_words_selected">%s söz</string>
+    <string name="gesture_data_date_range">Tarix aralığı</string>
+    <string name="gesture_data_much_data">Göndərilməmiş çoxlu məlumatınız var. Zəhmət olmasa göndərin və sonra köhnə məlumatı silin.</string>
+    <string name="gesture_data_how_to_use">Necə istifadə olunur</string>
+    <string name="gesture_data_active_description">&lt;i&gt;Aktiv toplamanı başlat&lt;/i&gt; düyməsinə toxunun, istəsəniz lüğəti dəyişin və göstərilən sözü jestlə yazmağa başlayın.&lt;br/&gt;
+        Jestiniz sözə uyğun gəlsə, məlumat yadda saxlanılır və növbəti söz göstərilir. Əks halda yenidən cəhd edə, sözü ötürə, və ya düzgün jest etdiyinizi təsdiqləyə bilərsiniz.&lt;br/&gt;
+        Yalnız tətbiqə daxil edilmiş və ya &lt;a href=%s&gt;lüğət anbarında&lt;/a&gt; mövcud olan lüğətlərdən istifadə edə bilərsiniz, başqa sözlər işlədilməyəcək.</string>
+    <string name="gesture_data_active">Aktiv toplama</string>
+    <string name="gesture_data_active_start">Aktiv toplamanı başlat</string>
+    <string name="gesture_data_active_stop">Aktiv toplamanı dayandır</string>
+    <string name="gesture_data_ends_at">Jest məlumatının toplanma mərhələsi %s tarixində bitəcək. Zəhmət olmasa məlumatınızı bu tarixdən əvvəl göndərin.</string>
+    <string name="gesture_data_ended">Jest məlumatının toplanma mərhələsi %s tarixində bitdi. Mövcud məlumatınızı paylaşa bilərsiniz, amma yenisini əlavə edə bilməzsiniz.</string>
+    <string name="gesture_data_share_all">Bütün %s sözü paylaş</string>
+    <string name="gesture_data_share_new">Əvvəllər göndərilməmiş %s sözü paylaş</string>
+    <string name="gesture_data_delete_dialog">%1$s yeni və %2$s artıq paylaşılmış söz üçün məlumatınız var.</string>
+    <string name="gesture_data_share_limit">Ölçü həddini aşmamaq üçün yalnız ilk %s söz ixrac olunacaq</string>
+    <string name="gesture_data_delete_dialog_all">Bütün %s sözü sil</string>
+    <string name="gesture_data_delete_dialog_confirm">Əminsiniz? Bu, %s sözü siləcək. Paylaşdığınız məlumatın göndərildiyinə əmin olun!</string>
+    <string name="gesture_data_delete_dialog_submitted">Göndərilmiş %s sözü sil</string>
+    <string name="gesture_data_many_not_shared_words">Göndərilməyi gözləyən %s-dən çox sözünüz var</string>
+    <string name="gesture_data_email_body">VACİB:\n\n
+        Salam!\n
+        Xatırladırıq ki, bu məlumat CC BY-SA 4.0 lisenziyası ilə ictimai olaraq paylaşılacaq və məxfiliyinizi qorumaq üçün siz müəllif kimi göstərilməyəcəksiniz.\n\n
+        Məlumatınızın hüquqlarını bizimlə bölüşdüyünüz üçün təşəkkür edirik. Onu yaxşı işə yönəldəcəyik!\n\n
+        Nəzərə alın ki, bu bildirişin sözlərini dəyişmək məlumatınızla nə edəcəyimizi dəyişmir. Bu, dəyişdirilə bilən müqavilə deyil, sadəcə dostcasına xatırlatmadır!\n
+        Məlumatınızla birlikdə bizə mesaj göndərmək istəyirsinizsə, onu buradakı xəttin altında yazın.\n
+        ---------------------------------------------\n</string>
+    <string name="gesture_data_promotion_message">Salam!\n
+        Jestlə yazma kitabxanasını quraşdırdığınız üçün HeliBoard-un tam açıq jestlə yazma kitabxanası yaratmaq layihəsi sizi maraqlandıra bilər.
+        Jest məlumatı ilə töhfə verərək kömək edə bilərsiniz. Ətraflı məlumat üçün jest məlumatının toplanması ekranına baxın.</string>
+    <string name="gesture_data_reminder_message">Salam!\n
+        Siz əvvəllər jest məlumatının toplanmasından istifadə etmisiniz, amma xeyli vaxtdır məlumat əlavə etməmisiniz. Yenidən töhfə vermək istəyirsiniz?</string>
+    <string name="gesture_data_take_me_there">Ora keç</string>
+    <string name="background_gesture_data_links">Fon toplaması haqqında məlumat:</string>
+    <string name="gesture_data_links">Aktiv toplama haqqında məlumat:</string>
+    <string name="gesture_data_background_gathering_switch">Fonda məlumat toplamasını işlət</string>
+    <string name="gesture_data_background_gathering_allowed_apps">İcazə verilən tətbiqlər: %s</string>
+    <string name="gesture_data_background_gathering_manual_save">Standart olaraq at</string>
+    <string name="gesture_data_background_gathering_manual_save_summary">Məlumat alət paneli düyməsi ilə əl ilə yadda saxlanılır</string>
+    <string name="gesture_data_background_gathering_info">Ətraflı məlumat</string>
+    <string name="gesture_data_background_gathering_info_message">Fonda məlumat toplamasını işə salmaq Heliboard-a başqa tətbiqlərdə yazdığınız jestləri qeyd etməyə imkan verir.
+        Bu, jestlə yazma layihəsi üçün çox faydalıdır, çünki xeyli məlumat verə bilir, hərçənd keyfiyyəti aktiv toplamadan aşağıdır.
+        Fonda məlumat toplaması aktiv toplanmış məlumatın əvəzi deyil, ona əlavədir, çünki məlumatın keyfiyyəti kəmiyyətindən vacibdir.\n\n
+        Fon toplamasında anonim dərc olunsa belə paylaşmaq üçün həddən artıq şəxsi saydığınız məlumatın toplanma ehtimalı yüksəkdir.
+        Bu səbəbdən jest məlumatının nə vaxt toplandığını və ona necə təsir edə biləcəyinizi aydınlaşdırmaq istəyirik.\n\n
+        Fon toplaması haqqında daha ətraflı izah edən videonu bu ekranın sağ alt hissəsindəki keçidlər bölməsində tapa bilərsiniz.</string>
+    <string name="gesture_data_background_gathering_indicator">Məlumat toplama göstəricisi</string>
+    <string name="gesture_data_background_gathering_indicator_message">Jest məlumatının qeyd oluna biləcəyi hər an klaviaturanın sol alt hissəsində göstərici ikonu görəcəksiniz.
+        Dairə dolu olduqda ən azı bir jest toplanıb və yadda saxlanmağı gözləyir.
+        Məlumat ya alət paneli düyməsi ilə (bax &lt;i&gt;%1$s&lt;/i&gt;), ya da avtomatik olaraq (&lt;i&gt;%2$s&lt;/i&gt; söndürülübsə) yadda saxlanılır.
+        Avtomatik saxlama adətən mətn sahələri dəyişdirilərkən və ya klaviatura bağlanarkən baş verir, amma mətn sahəsi başqa səbəbdən dəyişsə də baş verə bilər.
+        Məlumat yadda saxlanarkən göstərici qısa müddətə yaşıla dönəcək.</string>
+    <string name="gesture_data_background_gathering_control">Nəyin saxlanıldığını necə idarə etmək olar</string>
+    <string name="gesture_data_background_gathering_control_message">Ayarlardan asılı olmayaraq, məxfi rejimdə fonda məlumat toplaması söndürülür. O həmçinin həssas kimi işarələnmiş mətn sahələri üçün də söndürülür (parollar, e-poçt, və ya mətn sahəsi klaviaturadan sözləri öyrənməməyi istədikdə).
+        Yalnız əsas lüğətdə (tətbiqə daxil edilmiş və ya &lt;a href=%5$s&gt;lüğət anbarından&lt;/a&gt;) olan sözlər toplanacaq.
+        &lt;br&gt;&lt;br&gt;
+
+        &lt;i&gt;%1$s&lt;/i&gt; vasitəsilə hansı tətbiqlərdə fonda məlumat toplamasına icazə verdiyinizi seçə bilərsiniz.
+        Standart ayar bütün tətbiqləri söndürür və hər tətbiq üçün ayrıca icazə verməyi tələb edir. Bunun əvəzinə bütün tətbiqləri işə salıb hər tətbiq üçün ayrıca söndürməyi seçə bilərsiniz. Bu daha rahatdır, amma yeni quraşdırılan tətbiqlərdən də avtomatik olaraq məlumat toplanmasına icazə verəcək. Bu, gözləmədiyiniz məlumatın toplanmasına səbəb ola bilər.
+        &lt;br&gt;&lt;br&gt;
+
+        &lt;i&gt;%2$s&lt;/i&gt; ilə konkret həssas sözləri kənarlaşdıra bilərsiniz.
+        Kənarlaşdırılmış sözü jestlə yazdıqda göstərici ikonu yenə dolu görünəcək (\"məlumat yadda saxlanmağı gözləyir\"), amma adətən saxlanılacaq məlumat atılacaq.
+        Söz bloklanmazdan əvvəl artıq saxlanılmış bloklanmış sözlər məlumat ixrac edilərkən atılacaq.&lt;br&gt;
+        Nəzərə alın ki, fon toplaması yalnız əsas lüğətdə artıq olan sözləri toplayır, ona görə bloklamaq lazım gələcək yeganə sözlər sizi şəxsən müəyyən edə biləcək adi sözlərdir: adınız, küçəniz, şəhəriniz, əraziniz və s.
+        &lt;br&gt;&lt;br&gt;
+
+        &lt;i&gt;%3$s&lt;/i&gt; aktiv olduqda məlumat yalnız &lt;i&gt;%4$s&lt;/i&gt; alət paneli düyməsi ilə əl ilə saxlamağı seçdiyiniz halda saxlanılır (aşağıya baxın).
+        Məlumat saxlanılmasa, gözləyən məlumat mətn sahəsi dəyişdirildikdə və ya klaviatura bağlandıqda silinəcək.&lt;br&gt;
+        Bu rejimdə tətbiq və söz kənarlaşdırmaları yenə də qüvvədədir.
+        &lt;br&gt;&lt;br&gt;
+
+        &lt;i&gt;%4$s&lt;/i&gt; alət paneli düyməsi məlumat toplamasını idarə etmək üçün istifadə oluna bilər. Basmanın nəticəsi hazırkı vəziyyətdən asılıdır:
+        Fon toplaması söndürülübsə, o işə salınacaq.&lt;br&gt;
+        Uzun basmaq toplamanı beş dəqiqəlik söndürəcək.&lt;br&gt;
+        Adi basma ilə fonda məlumat toplamasını daha tez yenidən işə sala bilərsiniz.&lt;br&gt;
+        &lt;i&gt;%3$s&lt;/i&gt; aktiv olduqda gözləyən məlumat saxlanılacaq.&lt;br&gt;
+        Əks halda gözləyən məlumat atılacaq.&lt;br&gt;</string>
+    <string name="gesture_data_background_gathering_review_message">&lt;i&gt;%1$s&lt;/i&gt; ekranı vasitəsilə toplanmış məlumatı yoxlaya və süzgəcdən keçirə, həddən artıq həssas saydığınız məlumatı silə və məlumatı paylaşa bilərsiniz.
+        Silmə və paylaşma düymələri süzgəcdən keçmiş məlumat üzərində, və ya sözləri uzun basaraq seçmisinizsə seçim üzərində işləyəcək.
+        (Nəzərə alın ki, &lt;i&gt;%1$s&lt;/i&gt; ekranından kənardakı \"adi\" paylaşma ikonu yalnız aktiv toplamadan olan məlumatı paylaşacaq.)&lt;br&gt;
+        Paylaşılan məlumatın sırası qarışdırılır, ona görə ayrı-ayrı sözlərdən başqa heç nə çıxarıla bilməz.&lt;br&gt;
+        Bir jest üçün saxlanılan tam məlumata baxmaq istəyirsinizsə, onu fayla paylaşıb faylı &lt;a href=%2$s&gt;Swipe-O-Scope&lt;a&gt; proqramında aça bilərsiniz.</string>
+    <string name="gesture_data_background_apps_button">İcazə verilən tətbiqləri idarə et</string>
+    <string name="gesture_data_background_apps">Fonda məlumat toplamasına daxil ediləcək tətbiqləri seçin</string>
+    <string name="gesture_data_background_apps_include_default">Tətbiqləri standart olaraq daxil et</string>
+    <string name="gesture_data_background_excluded_words_button">Kənarlaşdırılmış sözləri idarə et</string>
+    <string name="gesture_data_background_dictionary">Lüğət: %s</string>
+    <string name="gesture_data_background_position">Mövqe: %s</string>
+    <string name="gesture_data_background_exclude_words">Sözü fon toplamasından kənarlaşdır</string>
+    <string name="gesture_data_long_press_select_hint">Seçmək üçün uzun basın</string>
+    <string name="background_gathering">Fonda məlumat toplaması</string>
+    <string name="gesture_data_show_active">Aktiv toplanmış məlumatı göstər</string>
+    <string name="gesture_data_show_background">Fon məlumatını göstər</string>
+    <string name="gesture_data_include_shared">Artıq göndərilmiş məlumatı da daxil et</string>
+    <string name="gesture_data_shared">göndərilib</string>
+    <string name="gesture_data_saving">Yadda saxlanılır… %s%%</string>
+    <string name="gesture_data_first_enable_dialog">Fonda məlumat toplamasına xoş gəlmisiniz!&lt;br&gt;
+        &lt;i&gt;%1$s&lt;/i&gt; düyməsini alət panelinə əlavə etmək istəyirsiniz?
+        Ondan məlumat toplamasını idarə etmək üçün istifadə edə bilərsiniz, ətraflı məlumat üçün &lt;i&gt;%2$s&lt;/i&gt; düyməsinə baxın.
+        &lt;br&gt;&lt;br&gt;
+        Standart olaraq fon toplaması bütün tətbiqlər üçün söndürülüb. Bu o deməkdir ki, hansı tətbiqlərə icazə verdiyinizi seçənə qədər heç nə toplanmayacaq.
+        Bunu %3$s dəyişə bilərsiniz.</string>
+    <string name="gesture_data_add_key">Alət paneli düyməsi əlavə et</string>
+    <string name="gesture_data_no_known_dict">Fon toplaması yalnız tətbiqə daxil edilmiş və ya &lt;a href=%s&gt;lüğət anbarında&lt;/a&gt; mövcud olan lüğətlərdən gələn sözləri toplayır.
+        Hazırda belə bir lüğətiniz aktiv deyil.</string>
+    <string name="gesture_data_swipe_o_scope">Jest məlumatını görsəlləşdirmək üçün alət: &lt;a href=%s&gt;Swipe-O-Scope&lt;/a&gt;</string>
+</resources>
