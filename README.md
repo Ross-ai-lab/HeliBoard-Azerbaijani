@@ -48,6 +48,10 @@ Download this repository first. Use the green **Code** button above, then **Down
 
 Open any app and type. The Azerbaijani letters are on the keys, and suggestions appear above them.
 
+### Optional, a tidier keyboard
+
+HeliBoard also offers Azerbaijani letters on a long press, which the old English layout needed. With this layout they are already on the keys, so the long press just repeats what you can see. Turn them off in HeliBoard settings, under Preferences, with the switch called **Remove redundant popups**.
+
 ## Quraşdırma (Azərbaycan dilində)
 
 HeliBoard proqramında Azərbaycan dili var, amma klaviatura ingilis QWERTY olaraq qalır. `ə ğ ı ö ş ü ç` hərfləri düymələrin üzərində yoxdur. Lüğət də yoxdur, ona görə söz təklifi və avtomatik düzəliş işləmir.
@@ -71,6 +75,10 @@ Bu paket hər ikisini həll edir. Proqramı dəyişdirmək lazım deyil.
 4. Emoji axtarışı üçün `dictionary/emoji_az.dict` faylı ilə də eyni addımı təkrarlayın.
 
 Hazırdır. İstənilən proqramda yazmağa başlayın.
+
+**İstəyə bağlı, daha səliqəli klaviatura**
+
+HeliBoard Azərbaycan hərflərini uzun basmaqla da təklif edir. Bu düzümdə həmin hərflər onsuz da düymələrin üzərindədir, ona görə uzun basmaq yalnız gördüyünüzü təkrarlayır. Onları HeliBoard ayarlarında, Preferences bölməsində, **Remove redundant popups** açarı ilə söndürün.
 
 ## App menu translation
 
