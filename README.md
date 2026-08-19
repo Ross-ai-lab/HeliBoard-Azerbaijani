@@ -11,7 +11,6 @@ This pack fixes both. Nothing here needs a modified app. You install the stock H
 | File | What it does |
 | --- | --- |
 | `azerbaijani.txt` | Keyboard layout, QÜERTY. All 32 Azerbaijani letters on the main keys. |
-| `azerbaijani-with-w.txt` | Same layout, but keeps `w` as a normal key. |
 | `dictionary/main_az.dict` | 50,000 Azerbaijani words. Gives suggestions, autocorrect and spell check. |
 | `dictionary/emoji_az.dict` | Emoji names in Azerbaijani, so emoji search works. |
 
@@ -26,16 +25,6 @@ q  ü  e  r  t  y  u  i  o  p  ö  ğ
 ```
 
 You still get `w` when you need it for web addresses and English words. Long press the `ü` key.
-
-If you would rather have `w` as a normal key, use `azerbaijani-with-w.txt` instead. It is the same arrangement with `w` back in its usual place and `ü` moved to the end of the middle row.
-
-```
-q  w  e  r  t  y  u  i  o  p  ö  ğ
- a  s  d  f  g  h  j  k  l  ı  ə  ü
-   z  x  c  v  b  n  m  ç  ş
-```
-
-Pick one. You can swap later at any time.
 
 ## Install
 
